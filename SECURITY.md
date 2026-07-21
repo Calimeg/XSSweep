@@ -6,7 +6,7 @@ If you discover a security vulnerability in XSSweep, please report it responsibl
 
 **Do not** open a public GitHub issue for security vulnerabilities.
 
-Instead, use GitHub's [private vulnerability reporting](https://github.com/OWNER/XSSweep/security/advisories/new) or contact the maintainer directly.
+Instead, use GitHub's [private vulnerability reporting](https://github.com/Calimeg/XSSweep/security/advisories/new) or contact the maintainer directly.
 
 When reporting, please include:
 
